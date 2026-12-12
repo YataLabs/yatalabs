@@ -8,7 +8,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yatalabs.com",
   description:
     "Yatalabs is a software house that designs and builds websites, custom web applications and digital solutions that help businesses move forward.",
-  tagline: "Digital solutions. Lasting impact.",
+  tagline: "Digital solutions, lasting impact",
 } as const;
 
 /**
@@ -33,7 +33,7 @@ export const contact = {
 export const nav = [
   { label: "Home", href: "#top" },
   { label: "Services", href: "#services" },
-  { label: "Our Work", href: "#work" },
+  { label: "Our work", href: "#work" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
 ] as const;
@@ -49,7 +49,7 @@ export const services: {
 }[] = [
   {
     n: "01",
-    title: "Website Development",
+    title: "Website development",
     body: "High-performance, responsive websites designed to strengthen your digital presence and support business objectives.",
     icon: "code",
     points: ["Marketing & company sites", "CMS integration", "Performance & SEO"],
@@ -63,7 +63,7 @@ export const services: {
   },
   {
     n: "03",
-    title: "Custom Digital Solutions",
+    title: "Custom digital solutions",
     body: "Tailored web applications and digital systems built around your business requirements.",
     icon: "systems",
     points: ["Web applications", "Dashboards & portals", "Integrations & automation"],
@@ -86,8 +86,8 @@ export const projects: {
 }[] = [
   {
     name: "YataPOS",
-    industry: "Our Product · Retail",
-    services: ["Mobile App", "Barcode Scanning", "Payments"],
+    industry: "Our product · Retail",
+    services: ["Mobile app", "Barcode scanning", "Payments"],
     description:
       "A point of sale app with a product catalog, barcode scanning, a cart, and cash, card and e-wallet payments.",
     image: { src: "/work/yatapos.webp", alt: "YataPOS cashier screen on a tablet at a shop counter, next to a barcode scanner and receipt printer", width: 1608, height: 978 },
@@ -96,7 +96,7 @@ export const projects: {
   {
     name: "Chrono Laboratory",
     industry: "Laboratory · Rotterdam",
-    services: ["Company Website", "Certificate Verification"],
+    services: ["Company website", "Certificate verification"],
     description:
       "A website for an independent analytical lab, with services and prices, sample submission, certificate verification by sample ID, and Telegram support.",
     image: { src: "/work/chrono-laboratory.webp", alt: "Chrono Laboratory homepage with the headline Know exactly what is in the vial and a certificate verification form", width: 1800, height: 975 },
@@ -105,8 +105,8 @@ export const projects: {
   },
   {
     name: "Desa Pagedangan",
-    industry: "Village Government · Tangerang",
-    services: ["Website", "Product Catalogue", "Next.js"],
+    industry: "Village government · Tangerang",
+    services: ["Website", "Product catalogue", "Next.js"],
     description:
       "A village website that helps local small businesses show and sell their products, alongside village services, facilities and news.",
     image: { src: "/work/desa-pagedangan.webp", alt: "Desa Pagedangan village portal homepage with a welcome banner and service cards", width: 1800, height: 912 },
@@ -115,8 +115,8 @@ export const projects: {
   },
   {
     name: "ITSEC Cybersecurity Summit 2024",
-    industry: "Cybersecurity Event · Jakarta",
-    services: ["Landing Page", "Event Registration"],
+    industry: "Cybersecurity event · Jakarta",
+    services: ["Landing page", "Event registration"],
     description:
       "The landing page for a cybersecurity summit in Jakarta, with the agenda, sponsors, a countdown and attendee registration.",
     image: { src: "/work/itsec-summit.webp", alt: "ITSEC Cybersecurity Summit 2024 landing page with event dates and a countdown timer", width: 1800, height: 908 },
@@ -191,3 +191,13 @@ export const mailtoHref = (subject?: string, body?: string) => {
 
 export const whatsappHref = (text?: string) =>
   `https://wa.me/${contact.whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ""}`;
+
+/** Clients shown as plain names, cleared for naming. `note` renders as a small tag. */
+export const clients: { name: string; note?: string }[] = [
+  { name: "ITSEC" },
+  { name: "Infracom Technology" },
+  { name: "Global Deal" },
+  { name: "Techtonix Studio" },
+  { name: "Desa Pagedangan", note: "Government · Banten" },
+  { name: "Banking client", note: "Under NDA" },
+];

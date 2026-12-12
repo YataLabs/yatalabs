@@ -5,8 +5,8 @@ type Variant = "primary" | "outline" | "ghost";
 type Size = "md" | "sm";
 
 const base =
-  "group inline-flex items-center justify-center gap-2.5 rounded-full font-normal tracking-[0.01em] whitespace-nowrap " +
-  "transition-[background-color,border-color,color,transform] duration-300 ease-out-quart active:scale-[0.98] " +
+  "group inline-flex items-center justify-center gap-2 rounded-full font-normal whitespace-nowrap " +
+  "transition-[background-color,border-color,color,transform] duration-200 ease-out-expo active:scale-[0.98] " +
   "disabled:pointer-events-none disabled:opacity-50";
 
 const variants: Record<Variant, string> = {
@@ -17,7 +17,7 @@ const variants: Record<Variant, string> = {
 
 const sizes: Record<Size, string> = {
   md: "h-12 px-6 text-sm",
-  sm: "h-10 px-5 text-[0.8125rem]",
+  sm: "h-10 px-5 text-sm",
 };
 
 export function buttonClass(variant: Variant = "primary", size: Size = "md", extra = "") {
@@ -28,7 +28,7 @@ function Arrow() {
   return (
     <ArrowRight
       aria-hidden
-      className="size-4 transition-transform duration-300 ease-out-quart group-hover:translate-x-0.5"
+      className="size-4 transition-transform duration-200 ease-out-expo group-hover:translate-x-0.5"
       strokeWidth={1.5}
     />
   );

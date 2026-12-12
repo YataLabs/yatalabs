@@ -6,13 +6,13 @@ import { projects } from "@/content/site";
 
 const layoutClass = {
   wide: "md:col-span-7",
-  narrow: "md:col-span-5 md:mt-28",
+  narrow: "md:col-span-5",
   half: "md:col-span-6",
 } as const;
 
 const aspectClass = {
   wide: "aspect-[16/10]",
-  narrow: "aspect-[4/3]",
+  narrow: "aspect-[8/7]",
   half: "aspect-[16/10]",
 } as const;
 
@@ -26,7 +26,7 @@ export function Work() {
   return (
     <section id="work" aria-labelledby="work-title" className="border-t border-line-soft py-28 md:py-36">
       <div className="shell">
-        <SectionHeading id="work-title" eyebrow="Selected Work" title="Built with purpose.">
+        <SectionHeading id="work-title" eyebrow="Selected work" title="Built with purpose">
           <p>Products, platforms and websites we have designed and built.</p>
         </SectionHeading>
 
@@ -44,7 +44,7 @@ export function Work() {
                     height={p.image.height}
                     sizes={sizes[p.layout]}
                     style={{ objectPosition: p.focus ?? "top" }}
-                    className="size-full object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-[1.03]"
+                    className="size-full object-cover"
                   />
                   {/* keep bright screenshots sitting inside the dark page */}
                   <div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/50 via-transparent to-transparent" />
@@ -58,7 +58,7 @@ export function Work() {
                         href={p.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 transition-colors hover:text-crimson-text"
+                        className="inline-flex items-center gap-2 transition-colors hover:text-muted"
                       >
                         {p.name}
                         <ArrowUpRight aria-hidden className="size-4" strokeWidth={1.5} />
@@ -68,7 +68,7 @@ export function Work() {
                       p.name
                     )}
                   </h3>
-                  <p className="text-xs tracking-[0.16em] text-muted uppercase">{p.industry}</p>
+                  <p className="text-sm text-dim">{p.industry}</p>
                 </div>
                 <p className="mt-3 max-w-lg leading-relaxed text-muted">{p.description}</p>
                 <ul aria-label="Services provided" className="mt-5 flex flex-wrap gap-2">

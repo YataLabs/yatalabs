@@ -83,7 +83,7 @@ export function Navbar() {
                 <a
                   href={item.href}
                   aria-current={isActive ? "location" : undefined}
-                  className={`relative px-4 py-2 text-[0.8125rem] tracking-wide transition-colors duration-300 ${
+                  className={`relative px-4 py-2 text-sm transition-colors duration-300 ${
                     isActive ? "text-fg" : "text-muted hover:text-fg"
                   }`}
                 >
@@ -102,8 +102,8 @@ export function Navbar() {
 
         <div className="flex items-center gap-3">
           <span className="hidden sm:block">
-            <ButtonLink href="#contact" variant="outline" size="sm">
-              Let&rsquo;s Talk
+            <ButtonLink href="#contact" variant="ghost" size="sm" arrow={false}>
+              Let&rsquo;s talk
             </ButtonLink>
           </span>
           <button
@@ -143,7 +143,7 @@ export function Navbar() {
           </ul>
           <div className="mt-auto pt-10">
             <ButtonLink href="#contact" onClick={() => setOpen(false)} className="w-full">
-              Let&rsquo;s Talk
+              Let&rsquo;s talk
             </ButtonLink>
             <a href={mailtoHref()} className="mt-6 block text-center text-sm text-muted">
               {contact.email}

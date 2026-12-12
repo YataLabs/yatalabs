@@ -10,7 +10,7 @@ export function Why() {
       className="relative isolate overflow-hidden border-t border-line-soft bg-ink-2 py-28 md:py-40"
     >
       {/* Oversized emblem, cropped: identity without decoration */}
-      <Emblem className="pointer-events-none absolute -bottom-[12%] -left-[14%] -z-10 w-[min(70rem,140vw)] text-crimson-deep opacity-[0.22]" />
+      <Emblem className="pointer-events-none absolute -bottom-[12%] -left-[14%] -z-10 w-[min(70rem,140vw)] text-ink-3" />
 
       <div className="shell grid gap-16 lg:grid-cols-12">
         <div className="lg:col-span-5">
@@ -22,13 +22,13 @@ export function Why() {
               </p>
               <h2
                 id="why-title"
-                className="mt-5 text-[2.5rem] leading-[1.04] font-extralight tracking-[-0.04em] text-balance md:text-6xl"
+                className="mt-5 text-[2.5rem] leading-[1.04] font-light tracking-[-0.04em] text-balance md:text-6xl"
               >
-                More than just <span className="font-normal text-crimson-display">development.</span>
+                More than just <span className="font-normal">development</span>
               </h2>
             </Reveal>
             <Reveal delay={120}>
-              <figure className="mt-12 flex max-w-sm gap-5 border-l border-crimson pl-5">
+              <figure className="mt-12 flex max-w-sm gap-5 border-l border-line pl-5">
                 <span lang="ja" aria-hidden className="text-sm leading-6 tracking-[0.3em] text-crimson-text [writing-mode:vertical-rl]">
                   八咫烏
                 </span>

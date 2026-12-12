@@ -18,40 +18,30 @@ export function Hero() {
       </div>
 
       <div className="shell flex flex-1 flex-col justify-center pt-32 pb-24 md:pt-36">
-        <div className="max-w-5xl">
-          <p className="eyebrow animate-rise" style={{ animationDelay: "100ms" }}>
+        <div className="max-w-5xl animate-rise" style={{ animationDelay: "100ms" }}>
+          <p className="eyebrow flex items-center gap-3">
+            <span aria-hidden className="slash !h-[3px] !w-4" />
             {site.tagline}
           </p>
 
           <h1
             id="hero-title"
-            className="mt-7 text-[3.25rem] leading-[0.98] font-extralight tracking-[-0.045em] sm:text-7xl lg:text-[5.75rem] xl:text-[6.5rem]"
+            className="mt-6 text-[3.25rem] leading-[0.98] font-light tracking-[-0.045em] sm:text-7xl lg:text-[5.75rem] xl:text-[6.5rem]"
           >
-            <span className="block animate-rise" style={{ animationDelay: "200ms" }}>
+            <span className="block">
               Build. <br className="sm:hidden" />Transform.
             </span>
-            <span
-              className="block animate-rise font-semibold text-crimson-display"
-              style={{ animationDelay: "320ms" }}
-            >
-              Grow.
-            </span>
+            <span className="block font-normal text-crimson-display">Grow.</span>
           </h1>
 
-          <p
-            className="mt-8 max-w-md animate-rise text-base leading-relaxed text-muted md:text-lg"
-            style={{ animationDelay: "440ms" }}
-          >
+          <p className="mt-8 max-w-md text-base leading-relaxed text-muted md:text-lg">
             We design and build modern digital solutions that help businesses move forward.
           </p>
 
-          <div
-            className="mt-10 flex animate-rise flex-col gap-3 sm:flex-row sm:items-center"
-            style={{ animationDelay: "560ms" }}
-          >
-            <ButtonLink href="#work">Explore Our Work</ButtonLink>
-            <ButtonLink href="#contact" variant="ghost">
-              Let&rsquo;s Talk
+          <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <ButtonLink href="#work">Explore our work</ButtonLink>
+            <ButtonLink href="#contact" variant="ghost" arrow={false}>
+              Let&rsquo;s talk
             </ButtonLink>
           </div>
         </div>
@@ -60,13 +50,13 @@ export function Hero() {
       <div className="shell flex animate-fade items-end justify-between pb-8 text-xs text-dim" style={{ animationDelay: "900ms" }}>
         <a href="#about" className="group flex items-center gap-3 transition-colors hover:text-muted">
           <span aria-hidden className="relative h-7 w-[1.125rem] rounded-full border border-line">
-            <span className="absolute top-1.5 left-1/2 h-1.5 w-px -translate-x-1/2 bg-muted motion-safe:animate-bounce" />
+            <span className="absolute top-1.5 left-1/2 h-1.5 w-px -translate-x-1/2 bg-muted" />
           </span>
           Scroll down
         </a>
-        <p className="hidden tracking-[0.18em] uppercase md:block">
-          Web Development <span className="mx-2 text-crimson">/</span> UI/UX Design{" "}
-          <span className="mx-2 text-crimson">/</span> Digital Solutions
+        <p className="hidden text-sm md:block">
+          Web development <span aria-hidden className="mx-2 text-line">/</span> UI/UX design{" "}
+          <span aria-hidden className="mx-2 text-line">/</span> Digital solutions
         </p>
       </div>
     </section>

@@ -131,7 +131,7 @@ export function ContactForm() {
           </button>
           <button type="submit" name="channel" value="email" className={buttonClass("primary", "md")}>
             <Mail aria-hidden className="size-4" strokeWidth={1.5} />
-            Start a Project
+            Start a project
           </button>
         </div>
       </div>
@@ -190,11 +190,11 @@ function Field({
       {/* Floating label: sits in the field, lifts on focus or when filled */}
       <label
         htmlFor={`f-${k}`}
-        className={`pointer-events-none absolute left-0 origin-left text-muted transition-all duration-300 ease-out-expo ${
+        className={`pointer-events-none absolute top-7 left-0 origin-left text-base text-muted transition-[transform,color] duration-200 ease-out-expo ${
           filled
-            ? "top-1 text-xs tracking-wide peer-focus:text-crimson-text"
-            : `top-7 text-base peer-focus:top-1 peer-focus:text-xs peer-focus:tracking-wide peer-focus:text-crimson-text ${
-                select ? "" : "peer-[:not(:placeholder-shown)]:top-1 peer-[:not(:placeholder-shown)]:text-xs peer-[:not(:placeholder-shown)]:tracking-wide"
+            ? "-translate-y-6 scale-75 peer-focus:text-crimson-text"
+            : `peer-focus:-translate-y-6 peer-focus:scale-75 peer-focus:text-crimson-text ${
+                select ? "" : "peer-[:not(:placeholder-shown)]:-translate-y-6 peer-[:not(:placeholder-shown)]:scale-75"
               }`
         }`}
       >
@@ -205,7 +205,7 @@ function Field({
       {select && (
         <ChevronDown aria-hidden className="pointer-events-none absolute right-0 bottom-4 size-4 text-muted" strokeWidth={1.5} />
       )}
-      <p id={`e-${k}`} className="min-h-6 pt-1.5 text-xs text-crimson-text">
+      <p id={`e-${k}`} className="min-h-6 pt-2 text-xs text-crimson-text">
         {error}
       </p>
     </div>
