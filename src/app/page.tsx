@@ -1,4 +1,5 @@
 import { Contact } from "@/components/sections/Contact";
+import { Clients } from "@/components/sections/Clients";
 import { Footer } from "@/components/sections/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { Intro } from "@/components/sections/Intro";
@@ -20,6 +21,7 @@ export default function Home() {
       <Navbar />
       <main id="main">
         <Hero />
+        <Clients />
         <Intro />
         <Services />
         <Work />

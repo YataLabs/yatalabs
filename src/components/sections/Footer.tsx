@@ -75,8 +75,8 @@ export function Footer() {
 function FooterCol({ title, className, children }: { title: string; className?: string; children: React.ReactNode }) {
   return (
     <div className={className}>
-      <h2 className="text-xs tracking-[0.2em] text-dim uppercase">{title}</h2>
-      <ul className="mt-6 space-y-3.5 text-sm text-muted">{children}</ul>
+      <h2 className="text-sm text-dim">{title}</h2>
+      <ul className="mt-4 space-y-3 text-sm text-muted">{children}</ul>
     </div>
   );
 }

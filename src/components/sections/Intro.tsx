@@ -15,7 +15,7 @@ export function Intro() {
           <Reveal>
             <h2
               id="intro-title"
-              className="text-[2.5rem] leading-[1.04] font-extralight tracking-[-0.04em] text-balance md:text-6xl lg:text-7xl"
+              className="text-[2.5rem] leading-[1.04] font-light tracking-[-0.04em] text-balance md:text-6xl lg:text-7xl"
             >
               Technology built around <span className="font-normal">your business.</span>
             </h2>

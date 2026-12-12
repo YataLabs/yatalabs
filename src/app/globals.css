@@ -19,21 +19,20 @@
   /* #8B001E fails contrast as small text on black, so text-level accents
      use a lifted tint of the same hue (≈5:1 on #080808). */
   --color-crimson-text: #eb3b5f;
-  /* Large display text (≥3:1 on #080808) */
+  /* Hero display word only (≥3:1 on #080808) */
   --color-crimson-display: #c00c36;
 
   --font-sans: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
 
-  --animate-rise: rise 0.9s var(--ease-out-expo) both;
-  --animate-fade: fade 1.2s var(--ease-out-quart) both;
+  --animate-rise: rise 0.8s var(--ease-out-expo) both;
+  --animate-fade: fade 1.2s var(--ease-out-expo) both;
 
   @keyframes rise {
     from {
       opacity: 0;
-      transform: translateY(18px);
+      transform: translateY(12px);
     }
     to {
       opacity: 1;
@@ -105,13 +104,11 @@
     }
   }
 
-  /* Small uppercase label used above section headings */
+  /* Small sentence-case label above section headings; the slash carries the accent */
   .eyebrow {
-    font-size: 0.75rem;
-    line-height: 1rem;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--color-crimson-text);
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: var(--color-muted);
   }
 
   /* The diagonal "slash" brand device */
@@ -128,7 +125,7 @@
   /* Scroll reveal: elements start hidden only when JS is running */
   .js [data-reveal] {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(12px);
     transition:
       opacity 0.9s var(--ease-out-expo),
       transform 0.9s var(--ease-out-expo);

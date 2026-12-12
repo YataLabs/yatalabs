@@ -1,6 +1,6 @@
 /**
  * Procedural architectural illustration for the hero: the corner of a dark
- * tower seen from street level, with one band of burgundy-lit floors.
+ * tower seen from street level, with one band of burgundy-lit floors, the only colour on the first screen.
  * Pure SVG (no image weight), deterministic, server-rendered.
  */
 
@@ -77,10 +77,6 @@ export function HeroArchitecture({ className }: { className?: string }) {
           <stop offset="0.55" stopColor="#0d0d0d" />
           <stop offset="1" stopColor="#080808" />
         </linearGradient>
-        <radialGradient id="ha-haze" cx="0.62" cy="0.62" r="0.55">
-          <stop offset="0" stopColor="#8b001e" stopOpacity="0.32" />
-          <stop offset="1" stopColor="#8b001e" stopOpacity="0" />
-        </radialGradient>
         <linearGradient id="ha-left" x1="1" y1="0" x2="0" y2="0">
           <stop offset="0" stopColor="#151515" />
           <stop offset="1" stopColor="#0a0a0a" />
@@ -89,31 +85,13 @@ export function HeroArchitecture({ className }: { className?: string }) {
           <stop offset="0" stopColor="#1a1a1a" />
           <stop offset="1" stopColor="#0c0c0c" />
         </linearGradient>
-        <linearGradient id="ha-beam" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#8b001e" stopOpacity="0" />
-          <stop offset="0.5" stopColor="#8b001e" stopOpacity="0.16" />
-          <stop offset="1" stopColor="#8b001e" stopOpacity="0" />
-        </linearGradient>
-        <filter id="ha-glow" x="-20%" y="-20%" width="140%" height="140%">
-          <feGaussianBlur stdDeviation="14" />
-        </filter>
       </defs>
 
       <rect width={W} height={H} fill="url(#ha-sky)" />
-      <rect width={W} height={H} fill="url(#ha-haze)" />
 
       {/* Faces */}
       <path d={left.outline} fill="url(#ha-left)" />
       <path d={right.outline} fill="url(#ha-right)" />
-
-      {/* Glow bleeding from the lit floors */}
-      <g filter="url(#ha-glow)" opacity="0.8">
-        {[...left.windows, ...right.windows]
-          .filter((w) => w.lit)
-          .map((w, idx) => (
-            <path key={`g${idx}`} d={w.d} fill="#8b001e" opacity={w.lit * 0.6} />
-          ))}
-      </g>
 
       {/* Glazing */}
       <g>
@@ -143,10 +121,6 @@ export function HeroArchitecture({ className }: { className?: string }) {
 
       {/* Corner edge highlight */}
       <line x1={CORNER_X} y1={TOP} x2={CORNER_X} y2={H} stroke="#3a3a3a" strokeWidth="1.2" />
-      <line x1={CORNER_X} y1={TOP} x2={CORNER_X} y2={H} stroke="#8b001e" strokeWidth="1" opacity="0.5" />
-
-      {/* Single diagonal light beam, the only decorative gesture */}
-      <path d={`M${W * 0.15},0 L${W * 0.42},0 L${W},${H * 0.78} L${W},${H} Z`} fill="url(#ha-beam)" />
     </svg>
   );
 }

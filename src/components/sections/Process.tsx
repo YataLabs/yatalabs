@@ -6,7 +6,7 @@ export function Process() {
   return (
     <section id="process" aria-labelledby="process-title" className="border-t border-line-soft py-28 md:py-36">
       <div className="shell">
-        <SectionHeading id="process-title" eyebrow="Our Process" title="From idea to impact." />
+        <SectionHeading id="process-title" eyebrow="Our process" title="From idea to impact" />
 
         <Reveal className="relative mt-16 md:mt-24">
           {/* Track: vertical on mobile, horizontal on desktop. Fill draws in on reveal. */}
@@ -22,7 +22,7 @@ export function Process() {
                   className="mt-1.5 size-[11px] rotate-45 border border-crimson bg-ink lg:mt-0"
                 />
                 <div className="lg:pr-6">
-                  <p className="text-sm tabular-nums text-crimson-text">{s.n}</p>
+                  <p className="text-sm tabular-nums text-dim">{s.n}</p>
                   <h3 className="mt-3 text-2xl font-light tracking-tight md:text-3xl">{s.title}</h3>
                   <p className="mt-4 max-w-xs leading-relaxed text-muted">{s.body}</p>
                 </div>
